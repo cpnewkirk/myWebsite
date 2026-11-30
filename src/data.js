@@ -237,7 +237,8 @@ export const projects = [
     tags: ["Research"],
     summary:
       "A qualitative narrative study examining engineering identity, belonging, and institutional experiences among LGBTQIA+ undergraduate students.",
-    stats: [{ n: "18", label: "research sources synthesized" }],
+    stats: [{ n: "18", label: "sources" }, { n: "6", label: "interviews" },
+    { n: "1", label: "case study" },],
     details: [
       "Managed the research lifecycle, including multi-channel participant recruitment, Qualtrics screening, and individual in-person interviews.",
       "Designed a narrative analysis framework and synthesized an 18-source literature review to identify systemic barriers, including technical/social dualism and the influence of regional climate on student persistence.",

@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import ProcessStepper from "../components/ProcessStepper.jsx";
+import fullLogo from "../assets/logos/full-logo.png";
 
 export default function About() {
   return (
@@ -28,6 +29,12 @@ export default function About() {
           D.C. chapter, and I value work built on clarity, ownership, and purpose.
         </p>
       </div>
+
+      <img
+        src={fullLogo}
+        alt="Living Archive Labs"
+        style={{ display: "block", width: "100%", maxWidth: 420, height: "auto", margin: "2.5rem auto" }}
+      />
 
       {/* <h2 className="section-title mt-5">How I work</h2> */}
       <ProcessStepper />

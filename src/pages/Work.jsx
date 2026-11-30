@@ -54,7 +54,8 @@ export default function Work() {
               <LogoSlot
                 logo={projectThumbnails[p.id]}
                 size="lg"
-                className="card-thumbnail"
+                kind="thumbnail"
+                className={`card-thumbnail thumb-${p.id}`}
               />
             ) : null}
           </ProjectCard>

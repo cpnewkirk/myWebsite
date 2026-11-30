@@ -1055,6 +1055,22 @@ main {
   object-position: center;
 }
 
+.asset-thumbnail {
+  display: block;
+  max-width: none;
+  /* overrides the 340px cap from .logo-lg */
+}
+
+/* Trivia Master is a tall screenshot: show all of it */
+.thumb-trivia {
+  background: #383b49;
+  /* matches the image's background */
+}
+
+.asset-thumbnail.thumb-trivia img {
+  object-fit: contain;
+}
+
 .asset-logo img {
   max-width: 100%;
   max-height: 100%;
