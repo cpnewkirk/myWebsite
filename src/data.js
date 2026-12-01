@@ -149,6 +149,10 @@ export const projects = [
     dates: "Aug 2025 – Present",
     role: "Co-Creative Producer",
     tags: ["Archives & Storytelling", "Research"],
+    link: {
+      label: "Explore the virtual exhibit",
+      href: "https://cpnewkirk.github.io/heart-of-the-program-virtual-exhibit/"
+    },
     summary:
       "An alumni-led documentary and historical preservation initiative capturing the history of the University of Oklahoma's engineering diversity programs and their impact across generations. Building a living archive of oral histories, photographs, videos, and artifacts toward a feature-length documentary for the program's 50th anniversary in 2030.",
     stats: [
