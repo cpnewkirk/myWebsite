@@ -5,7 +5,8 @@ export const site = {
   name: "Christian P. Newkirk",
   email: "christian.newkirk@livingarchivelabs.com",
   location: "Arlington, VA",
-  tagline: "Interaction design & software for museums, archives, and community stories.",
+  tagline:
+    "Interaction design & software for museums, archives, and community stories.",
 };
 
 // Place logo and thumbnail assets in src/assets/logos/.
@@ -57,11 +58,26 @@ export const thumbnails = {
 };
 
 export const social = [
-  { key: "linkedin", label: "LinkedIn", handle: "Christian Newkirk", href: "https://www.linkedin.com/in/cpnewkirk/" },
-  { key: "github", label: "GitHub", handle: "cpnewkirk", href: "https://github.com/cpnewkirk" },
+  {
+    key: "linkedin",
+    label: "LinkedIn",
+    handle: "Christian Newkirk",
+    href: "https://www.linkedin.com/in/cpnewkirk/",
+  },
+  {
+    key: "github",
+    label: "GitHub",
+    handle: "cpnewkirk",
+    href: "https://github.com/cpnewkirk",
+  },
   // { key: "instagram", label: "Instagram", handle: "@cpnewkirk", href: "https://www.instagram.com/cpnewkirk" },
   // { key: "twitch", label: "Twitch", handle: "Cozy Crispy", href: "https://twitch.tv/cpnewkirk" },
-  { key: "linktree", label: "Linktree", handle: "All my links", href: "https://linktr.ee/cpnewkirk" },
+  {
+    key: "linktree",
+    label: "Linktree",
+    handle: "All my links",
+    href: "https://linktr.ee/cpnewkirk",
+  },
 ];
 
 export const focusAreas = [
@@ -96,7 +112,8 @@ export const process = [
     emoji: "👂",
     title: "Start with people, not features",
     text: "Good design begins with stories. I use interviews, observation, and stakeholder conversations to understand what people need, value, and want to preserve.",
-    proof: "Conducted 11 interviews and gathered 100+ alumni reflections to understand the experiences worth documenting.",
+    proof:
+      "Conducted 11 interviews and gathered 100+ alumni reflections to understand the experiences worth documenting.",
   },
   {
     key: "map",
@@ -104,7 +121,8 @@ export const process = [
     emoji: "🗺️",
     title: "Find the patterns",
     text: "I synthesize research into themes, journeys, and structures that make complex information easier to understand and explore.",
-    proof: "Synthesized alumni reflections and historical material into a framework for a virtual exhibit and long-term archive.",
+    proof:
+      "Synthesized alumni reflections and historical material into a framework for a virtual exhibit and long-term archive.",
   },
   {
     key: "prototype",
@@ -112,7 +130,8 @@ export const process = [
     emoji: "✏️",
     title: "Make ideas tangible",
     text: "I turn concepts into early versions of an experience, from wireframes and story layouts to interactive demos. The goal is to make an idea concrete enough to evaluate.",
-    proof: "Shape the exhibit concept into sample story pages, navigation, and ways to explore the collection before finalizing the experience.",
+    proof:
+      "Shape the exhibit concept into sample story pages, navigation, and ways to explore the collection before finalizing the experience.",
   },
   {
     key: "test",
@@ -120,7 +139,8 @@ export const process = [
     emoji: "🧪",
     title: "Learn from real use",
     text: "I put early designs in front of the people they are meant to serve. I observe how they interact, listen to feedback, and identify what needs to change.",
-    proof: "Evaluate whether alumni feel accurately represented and whether visitors can easily discover and understand the stories.",
+    proof:
+      "Evaluate whether alumni feel accurately represented and whether visitors can easily discover and understand the stories.",
   },
   {
     key: "share",
@@ -128,7 +148,8 @@ export const process = [
     emoji: "🎁",
     title: "Make it open and accessible",
     text: "The goal is to create experiences that welcome different audiences, make knowledge easier to access, and preserve it for the future.",
-    proof: "Bring community history together through documentary storytelling, a virtual exhibit, and a long-term digital archive.",
+    proof:
+      "Bring community history together through documentary storytelling, a virtual exhibit, and a long-term digital archive.",
   },
 ];
 
@@ -137,7 +158,7 @@ export const filters = [
   "Archives & Storytelling",
   "Interactive & Games",
   "Research",
-  "Engineering"
+  "Engineering",
 ];
 
 export const projects = [
@@ -151,7 +172,7 @@ export const projects = [
     tags: ["Archives & Storytelling", "Research"],
     link: {
       label: "Explore the virtual exhibit",
-      href: "https://cpnewkirk.github.io/heart-of-the-program-virtual-exhibit/"
+      href: "https://cpnewkirk.github.io/heart-of-the-program-virtual-exhibit/",
     },
     summary:
       "An alumni-led documentary and historical preservation initiative capturing the history of the University of Oklahoma's engineering diversity programs and their impact across generations. Building a living archive of oral histories, photographs, videos, and artifacts toward a feature-length documentary for the program's 50th anniversary in 2030.",
@@ -178,7 +199,7 @@ export const projects = [
     tags: ["Interactive & Games"],
     link: {
       label: "Play on Itch.io",
-      href: "https://cpnewkirk.itch.io/the-despair-debacle-origins"
+      href: "https://cpnewkirk.itch.io/the-despair-debacle-origins",
     },
     summary:
       "A 20-minute mystery visual novel, developed in Godot and published on Itch.io for public playtesting and feedback.",
@@ -197,7 +218,7 @@ export const projects = [
     tags: ["Interactive & Games", "Engineering"],
     link: {
       label: "Download the Android APK",
-      href: "https://drive.google.com/drive/folders/1849ss-7dQaf6eMoItCsymTqHbl3yrixx?usp=drive_link"
+      href: "https://drive.google.com/drive/folders/1849ss-7dQaf6eMoItCsymTqHbl3yrixx?usp=drive_link",
     },
     summary:
       "A cloud-connected Android trivia game built with Unity and Google Firestore.",
@@ -217,7 +238,7 @@ export const projects = [
     tags: ["Interactive & Games", "Engineering"],
     link: {
       label: "Play in your browser",
-      href: "https://cpnewkirk.github.io/myGame"
+      href: "https://cpnewkirk.github.io/myGame",
     },
     summary:
       "A browser-based fan game that connects four minigames through one explorable overworld, built with JavaScript, HTML, and CSS.",
@@ -241,8 +262,11 @@ export const projects = [
     tags: ["Research"],
     summary:
       "A qualitative narrative study examining engineering identity, belonging, and institutional experiences among LGBTQIA+ undergraduate students.",
-    stats: [{ n: "18", label: "sources" }, { n: "6", label: "interviews" },
-    { n: "1", label: "case study" },],
+    stats: [
+      { n: "18", label: "sources" },
+      { n: "6", label: "interviews" },
+      { n: "1", label: "case study" },
+    ],
     details: [
       "Managed the research lifecycle, including multi-channel participant recruitment, Qualtrics screening, and individual in-person interviews.",
       "Designed a narrative analysis framework and synthesized an 18-source literature review to identify systemic barriers, including technical/social dualism and the influence of regional climate on student persistence.",
@@ -258,7 +282,7 @@ export const projects = [
     tags: ["Archives & Storytelling", "Research"],
     link: {
       label: "Watch the documentary",
-      href: "https://www.youtube.com/watch?v=1F-KBXw4VJs"
+      href: "https://www.youtube.com/watch?v=1F-KBXw4VJs",
     },
     summary:
       "A five-episode family-history documentary series combining archival research, DNA analysis, immigration records, and historical interpretation.",
@@ -297,7 +321,8 @@ export const projects = [
   },
   {
     id: "composites",
-    title: "Additive Manufacturing of Continuous Carbon Fiber Reinforced PLA Composites",
+    title:
+      "Additive Manufacturing of Continuous Carbon Fiber Reinforced PLA Composites",
     kicker: "University of Oklahoma · Engineering research",
     dates: "Aug 2020 – Feb 2021",
     role: "Research Assistant",
@@ -333,16 +358,14 @@ export const cv = [
     items: [
       {
         head: "George Washington University",
-        meta: "Washington, D.C. · May 2028",
+        meta: "Washington, D.C. · May 2029",
         sub: "M.A. in Interaction Design",
       },
       {
         head: "University of Oklahoma",
         meta: "Norman, OK · May 2023",
         sub: "B.S. in Mechanical Engineering, Certificates in Engineering Leadership and Global Engagement",
-        bullets: [
-          "Honors College, Summa Cum Laude · GPA 3.94/4.00"
-        ],
+        bullets: ["Honors College, Summa Cum Laude · GPA 3.94/4.00"],
       },
       {
         head: "University of Oklahoma Italian Study Center",
