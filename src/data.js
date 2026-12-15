@@ -159,6 +159,7 @@ export const filters = [
   "Interactive & Games",
   "Research",
   "Engineering",
+  "Education",
 ];
 
 export const projects = [
@@ -188,6 +189,21 @@ export const projects = [
       "Completed 11+ formal interviews, then coordinated the August 2026 production with approximately 15 alumni and 55 students through interviews, student presentations, engineering challenges, and intergenerational activities.",
       "Collected 100+ responses to the Pillar of Hope activity, capturing reflections on the people and experiences that shaped generations of engineers.",
       "Established four active volunteer teams and a 50-subscriber newsletter community, and are developing a feature-length documentary and living archive for the program's 50th anniversary in 2030.",
+    ],
+  },
+  {
+    id: "stem-activities",
+    title: "Engineering Through Latino Culture",
+    kicker: "STEM education · Curriculum design",
+    dates: "2026",
+    role: "Activity designer",
+    tags: ["Education"],
+    link: { label: "Browse the activities", href: "/activities" },
+    summary:
+      "Free, hands-on engineering design challenges rooted in Latino history and culture.",
+    stats: [{ n: "9", label: "activities" }],
+    details: [
+      "Wrote design challenges with judging rubrics, grade-level adjustments, and facilitator notes.",
     ],
   },
   {

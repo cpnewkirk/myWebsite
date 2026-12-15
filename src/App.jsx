@@ -7,6 +7,7 @@ import Work from "./pages/Work.jsx";
 import About from "./pages/About.jsx";
 import CV from "./pages/CV.jsx";
 import Contact from "./pages/Contact.jsx";
+import Activities from "./pages/Activities.jsx";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -33,6 +34,7 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/cv" element={<CV />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/activities" element={<Activities />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>

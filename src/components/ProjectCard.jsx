@@ -1,5 +1,6 @@
 
 import { useState, useId } from "react";
+import { Link } from "react-router-dom";
 
 export default function ProjectCard({ project, children }) {
   const [open, setOpen] = useState(false);
@@ -33,15 +34,21 @@ export default function ProjectCard({ project, children }) {
 
       {project.link && (
         <p className="card-link">
-          <a
-            className="text-link"
-            href={project.link.href}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {project.link.label} <span aria-hidden="true">↗</span>
-            <span className="visually-hidden"> (opens in a new tab)</span>
-          </a>
+          {project.link.href.startsWith("/") ? (
+            <Link className="text-link" to={project.link.href}>
+              {project.link.label} <span aria-hidden="true">→</span>
+            </Link>
+          ) : (
+            <a
+              className="text-link"
+              href={project.link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {project.link.label} <span aria-hidden="true">↗</span>
+              <span className="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          )}
         </p>
       )}
 
