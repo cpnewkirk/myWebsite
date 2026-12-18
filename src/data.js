@@ -55,6 +55,11 @@ export const thumbnails = {
     name: "Trivia Master",
     alt: "Trivia Master project thumbnail",
   },
+  museumGames: {
+    file: "museum-games-thumbnail",
+    name: "Museum Games",
+    alt: "Interactive museum game collection featuring artwork and object-based puzzles",
+  },
 };
 
 export const social = [
@@ -84,7 +89,7 @@ export const focusAreas = [
   {
     icon: "🏛️",
     title: "Museum & cultural technology",
-    text: "Designing digital exhibits, visitor experiences, and collection tools that make complex histories easier to explore. Smithsonian National Museum of the American Latino volunteer and certified tour guide.",
+    text: "Designing interactive exhibits, digital collections, and playful learning experiences that connect audiences with art, history, and cultural heritage. Smithsonian National Museum of the American Latino volunteer and certified tour guide.",
   },
   {
     icon: "🎙️",
@@ -189,6 +194,29 @@ export const projects = [
       "Completed 11+ formal interviews, then coordinated the August 2026 production with approximately 15 alumni and 55 students through interviews, student presentations, engineering challenges, and intergenerational activities.",
       "Collected 100+ responses to the Pillar of Hope activity, capturing reflections on the people and experiences that shaped generations of engineers.",
       "Established four active volunteer teams and a 50-subscriber newsletter community, and are developing a feature-length documentary and living archive for the program's 50th anniversary in 2030.",
+    ],
+  },
+  {
+    id: "museum-games",
+    featured: true,
+    title: "Museum Games",
+    kicker: "Museum technology · Interactive learning · React",
+    dates: "Dec 2026 – Present",
+    role: "Designer & developer",
+    tags: ["Interactive & Games", "Education"],
+    summary:
+      "An interactive collection of museum-inspired games that transforms works of art and historical objects into playful learning experiences. Built with React and the Metropolitan Museum of Art's Open Access API, the project encourages visitors to explore collections through puzzles, observation, and object-based challenges.",
+    stats: [
+      { n: "5", label: "interactive games" },
+      { n: "MET", label: "Open Access API" },
+      { n: "React", label: "web application" },
+    ],
+    details: [
+      "Designed and developed a collection of interactive museum games that encourage exploration of artworks, historical objects, and museum collections through playful challenges.",
+      "Integrated the Metropolitan Museum of Art's Open Access API to retrieve collection records, artwork information, and publicly available object imagery.",
+      "Developed multiple game mechanics and interaction patterns, translating museum collection data into puzzles and educational experiences.",
+      "Designed a cohesive visual identity and reusable interface components to create a unified experience across the game collection.",
+      "Built browser-based gameplay with an emphasis on accessibility, intuitive interactions, and immediate feedback.",
     ],
   },
   {
