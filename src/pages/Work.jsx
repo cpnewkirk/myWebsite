@@ -15,6 +15,7 @@ export default function Work() {
     docuseries: thumbnails.docuseries,
     "visual-novel": thumbnails.despairDebacle,
     trivia: thumbnails.triviaMaster,
+    "museum-games": thumbnails.museumGames,
   };
 
   return (
