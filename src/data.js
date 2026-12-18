@@ -198,12 +198,15 @@ export const projects = [
   },
   {
     id: "museum-games",
-    featured: true,
     title: "Museum Games",
     kicker: "Museum technology · Interactive learning · React",
     dates: "Dec 2026 – Present",
     role: "Designer & developer",
     tags: ["Interactive & Games", "Education"],
+    link: {
+      label: "Play the museum games",
+      href: "https://cpnewkirk.github.io/museumGame/",
+    },
     summary:
       "An interactive collection of museum-inspired games that transforms works of art and historical objects into playful learning experiences. Built with React and the Metropolitan Museum of Art's Open Access API, the project encourages visitors to explore collections through puzzles, observation, and object-based challenges.",
     stats: [
